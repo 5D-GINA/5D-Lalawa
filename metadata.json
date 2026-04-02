@@ -1,0 +1,7 @@
+{
+  "name": "五次元心家",
+  "description": "五次元心家：提供正念心情定錨、療癒畫作生成與菈菈娃 AI 陪伴對話，紀錄您的心靈成長曲線。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>五次元心家</title>
+    <script>
+      // Robust shim for process.env in browser
+      window.process = window.process || {};
+      window.process.env = window.process.env || { NODE_ENV: 'production' };
+      
+      // If the platform injects keys directly onto window, sync them to process.env
+      window.addEventListener('load', () => {
+        if ((window).GEMINI_API_KEY) window.process.env.GEMINI_API_KEY = (window).GEMINI_API_KEY;
+        if ((window).API_KEY) window.process.env.API_KEY = (window).API_KEY;
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
